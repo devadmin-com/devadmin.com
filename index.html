@@ -18,8 +18,14 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/css/site.css?v=4">
+  <link rel="stylesheet" href="/assets/css/site.css?v=5">
   <script>document.documentElement.classList.add('js')</script>
+  <script type="importmap">
+    { "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+    } }
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -43,6 +49,7 @@
   <main id="main">
     <!-- Hero: a team channel where people and agents work together -->
     <section class="hero">
+      <canvas class="hero-3d" data-hero-3d aria-hidden="true"></canvas>
       <div class="wrap">
         <div>
           <h1>We build agents that run businesses.</h1>
@@ -51,9 +58,13 @@
             <a class="btn btn--primary" href="#contact">Book a scoping call</a>
             <a class="btn btn--ghost" href="#agents">Meet the agents</a>
           </div>
-          <div class="hero-key" aria-hidden="true">
-            <span><i class="dot dot--human"></i>Person</span>
-            <span><i class="dot dot--agent"></i>Agent</span>
+          <div class="hero-play">
+            <button class="hire-btn" type="button" data-hire hidden><span aria-hidden="true">+</span> Hire an agent</button>
+            <div class="hero-key" aria-hidden="true">
+              <span><i class="dot dot--human"></i>Person</span>
+              <span><i class="dot dot--agent"></i>Agent</span>
+              <span class="team-count" data-team-count></span>
+            </div>
           </div>
         </div>
 
@@ -444,6 +455,7 @@
     </div>
   </footer>
 
-  <script src="/assets/js/site.js?v=4" defer></script>
+  <script src="/assets/js/site.js?v=5" defer></script>
+  <script type="module" src="/assets/js/hero3d.js?v=2"></script>
 </body>
 </html>

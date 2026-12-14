@@ -146,6 +146,32 @@ p { margin: 0 0 1em; }
   .hero .wrap { grid-template-columns: 1fr; }
 }
 
+/* ---------- Hero 3D team network ---------- */
+.hero-3d { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; display: block; }
+.hero .wrap { position: relative; z-index: 1; pointer-events: none; }
+.hero .wrap > * { pointer-events: auto; }
+.hero.has-3d::after { /* keep the headline readable over the network */
+  content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none;
+  background: linear-gradient(90deg, rgba(245,246,248,.96) 0%, rgba(245,246,248,.9) 40%, rgba(245,246,248,0) 56%);
+}
+@media (max-width: 960px) {
+  .hero.has-3d::after { background: linear-gradient(180deg, rgba(245,246,248,.9) 0%, rgba(245,246,248,.75) 45%, rgba(245,246,248,.2) 100%); }
+}
+.hero .wrap > div:first-child { position: relative; z-index: 2; }
+.hero-play { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; margin-top: 28px; }
+.hero-play .hero-key { margin-top: 0; }
+.team-count { font-variant-numeric: tabular-nums; color: var(--ink); font-weight: 600; }
+.hire-btn {
+  display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px 9px 10px; border-radius: 999px;
+  border: 1.5px dashed var(--agent-deep); background: var(--agent-tint); color: var(--agent-deep);
+  font: 700 .92rem var(--font); cursor: pointer; transition: transform .2s cubic-bezier(.3,1.8,.5,1), background .2s;
+}
+.hire-btn span { width: 24px; height: 24px; border-radius: 8px; background: var(--agent); box-shadow: inset 0 0 0 1.5px var(--agent-edge); display: grid; place-items: center; color: var(--ink); font-size: 1.1rem; line-height: 1; transition: transform .4s cubic-bezier(.3,1.8,.5,1); }
+.hire-btn:hover { background: var(--agent); }
+.hire-btn:hover span { transform: rotate(90deg); }
+.hire-btn:active { transform: scale(.94); }
+@media (prefers-reduced-motion: reduce) { .hire-btn, .hire-btn span { transition: none; } }
+
 /* Team channel mock */
 .channel {
   background: var(--white); border: 1px solid var(--line); border-radius: 22px;
