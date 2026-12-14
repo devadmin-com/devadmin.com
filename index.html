@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Devadmin — Globally distributed web development team</title>
-  <meta name="description" content="Devadmin is a globally distributed web software development team working on high-performance systems serving millions of pages every day.">
+  <title>Devadmin — We build agents that run businesses</title>
+  <meta name="description" content="Devadmin designs, builds and looks after AI agents for operations, communications and marketing. Each one joins your team like a new hire: a role, a manager, and clear limits.">
   <link rel="canonical" href="https://devadmin.com/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Devadmin">
-  <meta property="og:title" content="Welcome to Devadmin">
-  <meta property="og:description" content="A globally distributed web software development team working on high-performance systems serving millions of pages every day.">
+  <meta property="og:title" content="Devadmin — We build agents that run businesses">
+  <meta property="og:description" content="AI agents for operations, communications and marketing that join your team like a new hire.">
   <meta property="og:url" content="https://devadmin.com/">
   <meta property="og:image" content="https://devadmin.com/assets/img/logo.png">
   <link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32">
@@ -17,94 +17,414 @@
   <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@300;400;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/css/site.css?v=1">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/site.css?v=4">
+  <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header">
     <div class="wrap">
-      <a class="brand" href="/" aria-label="Devadmin home"><img src="/assets/img/logo.png" alt="" width="52" height="34"><span>Devadmin</span></a>
+      <a class="brand" href="/" aria-label="Devadmin home"><img src="/assets/img/logo.png" alt="" width="46" height="30"><span>Devadmin</span></a>
       <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false">Menu</button>
       <nav class="nav" id="site-nav" aria-label="Main">
         <ul>
-          <li><a href="/" aria-current="page">Home</a></li>
-          <li><a href="/work-with-us/">Work With Us</a></li>
+          <li><a href="/#agents">Agents</a></li>
+          <li><a href="/#how">How it works</a></li>
           <li><a href="/values/">Our Values</a></li>
-          <li><a href="/jobs/">Jobs</a></li>
-          <li><a class="nav-ext" href="https://www.youtube.com/channel/UCO7cIjyMW2nSsRySxSyuRMg/playlists" rel="noopener">Our YouTube</a></li>
+          <li><a href="/work-with-us/">Work With Us</a></li>
+          <li><a class="nav-cta" href="/#contact">Talk to us</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
   <main id="main">
+    <!-- Hero: a team channel where people and agents work together -->
     <section class="hero">
       <div class="wrap">
         <div>
-          <span class="eyebrow">Dev Admin</span>
-          <h1>Welcome to Devadmin</h1>
-          <p class="lede">Devadmin is a globally distributed web software development team working on high-performance systems serving millions of pages every day. Devadmin is a distributed agile team following latest collaboration principles. Devadmin is a learning organisation following distributed team best practices.</p>
+          <h1>We build agents that run businesses.</h1>
+          <p class="lede">Devadmin designs, builds and looks after AI agents for operations, communications and marketing. Each one joins your team like a new hire: with a role, a manager, and a clear line between what it does alone and what it checks with you.</p>
           <div class="btn-row">
-            <a class="btn btn--primary" href="/work-with-us/">Why Work at Devadmin? →</a>
-            <a class="btn btn--ghost" href="/jobs/">Currently Open Positions</a>
+            <a class="btn btn--primary" href="#contact">Book a scoping call</a>
+            <a class="btn btn--ghost" href="#agents">Meet the agents</a>
+          </div>
+          <div class="hero-key" aria-hidden="true">
+            <span><i class="dot dot--human"></i>Person</span>
+            <span><i class="dot dot--agent"></i>Agent</span>
           </div>
         </div>
-        <div class="hero-art">
-          <img src="/assets/img/logo.png" alt="Devadmin logo" width="800" height="526" fetchpriority="high">
+
+        <figure class="channel" aria-label="Example: a team channel where an operations lead and two agents close the month">
+          <div class="channel-top">
+            <div><b>#month-end</b><br><small>3 people, 2 agents</small></div>
+            <div class="roster-mini" aria-hidden="true"><i class="h">MK</i><i class="h">JR</i><i class="h">SL</i><i class="a">L</i><i class="a">B</i></div>
+          </div>
+          <ol class="channel-feed" data-channel>
+            <li class="msg msg--human" data-wait="600">
+              <span class="av" aria-hidden="true">MK</span>
+              <div><span class="who">Maya <em>Ops lead</em></span>
+                <p>Month-end again. Can we get supplier invoices reconciled before Friday?</p></div>
+            </li>
+            <li class="msg msg--agent" data-wait="1800" data-typing>
+              <span class="av" aria-hidden="true">L</span>
+              <div><span class="who">Ledger <em>Agent</em></span>
+                <p>On it. 212 of 215 invoices match their purchase orders. The other 3 are off by small amounts, so I drafted a query to each supplier.</p>
+                <div class="approve" data-approve><span data-approve-label>Send 3 supplier queries?</span><span class="fake-btn" data-approve-btn>Approve</span></div></div>
+            </li>
+            <li class="msg msg--agent" data-wait="2600" data-typing>
+              <span class="av" aria-hidden="true">L</span>
+              <div><span class="who">Ledger <em>Agent</em></span>
+                <p>Sent. I'll follow up Thursday morning if anyone hasn't replied, and the checklist is up to date.</p></div>
+            </li>
+            <li class="msg msg--agent" data-wait="1800" data-typing>
+              <span class="av" aria-hidden="true">B</span>
+              <div><span class="who">Briefing <em>Agent</em></span>
+                <p>I've added the 3 open queries to Friday's team update. Draft is ready for Maya.</p></div>
+            </li>
+          </ol>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Ticker: what agents did today -->
+    <div class="ticker" aria-hidden="true">
+      <ul class="ticker-track"><li><b>Ledger</b> matched 38 payments to invoices</li><li><b>Scout</b> flagged a competitor price change</li><li><b>Intake</b> routed 14 new requests</li><li><b>Echo</b> scheduled 4 posts from one case study</li><li><b>Inbox</b> followed up with 6 quiet leads</li><li><b>Briefing</b> drafted Friday’s team update</li><li><b>Ledger</b> closed the month-end checklist</li><li><b>Scout</b> summarised 52 new reviews</li><li><b>Ledger</b> matched 38 payments to invoices</li><li><b>Scout</b> flagged a competitor price change</li><li><b>Intake</b> routed 14 new requests</li><li><b>Echo</b> scheduled 4 posts from one case study</li><li><b>Inbox</b> followed up with 6 quiet leads</li><li><b>Briefing</b> drafted Friday’s team update</li><li><b>Ledger</b> closed the month-end checklist</li><li><b>Scout</b> summarised 52 new reviews</li></ul>
+    </div>
+
+    <!-- Control room: an agentic business, running -->
+    <section class="section control" id="control-room">
+      <div class="wrap control-grid">
+        <div class="control-copy">
+          <h2>This is an agentic business.</h2>
+          <p>People set direction and make the calls. Agents run the routine work, around the clock, and report back. When something needs judgement, it lands in front of the right person with the work already done.</p>
+          <p class="control-note">An example morning at a 30-person company, played live.</p>
+        </div>
+        <div class="console" data-console>
+          <div class="console-top">
+            <b>Control room</b>
+            <span class="console-live"><i></i>Live <time data-clock>09:41</time></span>
+          </div>
+          <ul class="cr-agents"><li class="cr-agent" data-agent="Intake"><span class="cr-av">In</span><span class="cr-name">Intake</span><span class="cr-status is-work" data-status>Working</span><span class="cr-task" data-task>Routing new requests</span></li><li class="cr-agent" data-agent="Ledger"><span class="cr-av">Le</span><span class="cr-name">Ledger</span><span class="cr-status is-work" data-status>Working</span><span class="cr-task" data-task>Matching payments to invoices</span></li><li class="cr-agent" data-agent="Inbox"><span class="cr-av">Ib</span><span class="cr-name">Inbox</span><span class="cr-status is-wait" data-status>Waiting on you</span><span class="cr-task" data-task>Draft reply waiting for Dan</span></li><li class="cr-agent" data-agent="Briefing"><span class="cr-av">Br</span><span class="cr-name">Briefing</span><span class="cr-status is-work" data-status>Working</span><span class="cr-task" data-task>Writing Friday’s update</span></li><li class="cr-agent" data-agent="Scout"><span class="cr-av">Sc</span><span class="cr-name">Scout</span><span class="cr-status is-work" data-status>Working</span><span class="cr-task" data-task>Reading 52 new reviews</span></li><li class="cr-agent" data-agent="Echo"><span class="cr-av">Ec</span><span class="cr-name">Echo</span><span class="cr-status is-wait" data-status>Waiting on you</span><span class="cr-task" data-task>Newsletter draft waiting for Ana</span></li></ul>
+          <div class="cr-log-head"><span>Activity</span><span data-waiting>2 waiting on a person</span></div>
+          <ol class="cr-log" data-log><li class="cr-ev cr-ev--a"><time>09:38</time><b>Scout</b><span>Competitor cut prices on 3 plans. Brief sent to Ana.</span></li><li class="cr-ev cr-ev--h"><time>09:36</time><b>Maya</b><span>Approved Ledger’s supplier query.</span></li><li class="cr-ev cr-ev--w"><time>09:35</time><b>Ledger</b><span>Supplier invoice is €1,240 over its purchase order. Asked Maya.</span></li><li class="cr-ev cr-ev--a"><time>09:31</time><b>Intake</b><span>Routed 14 new requests and asked 2 customers for order numbers.</span></li></ol>
         </div>
       </div>
     </section>
 
-    <section class="section section--soft">
+    <!-- Org chart: agents in the structure, reporting to people -->
+    <section class="section section--org" id="team">
       <div class="wrap">
-        <div class="cards">
-          <a class="card" href="/work-with-us/">
-            <span class="card-num">01</span>
-            <h3>Why Work at Devadmin?</h3>
-            <p>Real-world challenges, shared decision making, agile processes and a team that learns together.</p>
-            <span class="card-arrow">Work With Us →</span>
-          </a>
-          <a class="card" href="/jobs/">
-            <span class="card-num">02</span>
-            <h3>Currently Open Positions</h3>
-            <p>See the roles we are hiring for right now.</p>
-            <span class="card-arrow">Jobs →</span>
-          </a>
-          <a class="card" href="/values/">
-            <span class="card-num">03</span>
-            <h3>Our Values</h3>
-            <p>Spirit, Professionalism &amp; Communication — the basis of our shared team culture.</p>
-            <span class="card-arrow">Our Values →</span>
-          </a>
-          <a class="card" href="https://www.youtube.com/channel/UCO7cIjyMW2nSsRySxSyuRMg/playlists" rel="noopener">
-            <span class="card-num">04</span>
-            <h3>Our YouTube</h3>
-            <p>Recordings from our learning meetings and more.</p>
-            <span class="card-arrow">Watch ↗</span>
-          </a>
+        <div class="org-head">
+          <h2>Your org chart, with agents in it</h2>
+          <p>Agents sit in the same structure as everyone else. Each one reports to a person, works next to people on the same team, and hands work to other agents when a job crosses departments.</p>
+          <ul class="org-key" aria-hidden="true">
+            <li><i class="dot dot--human"></i>Person</li>
+            <li><i class="dot dot--agent"></i>Agent</li>
+            <li><i class="key-line"></i>Reports to</li>
+            <li><i class="key-line key-line--hand"></i>Hands work to</li>
+          </ul>
+        </div>
+        <div class="org-scroll" data-reveal>
+          <svg class="org" viewBox="0 0 1000 470" role="img" aria-labelledby="org-title org-desc"><title id="org-title">An org chart with people and agents</title><desc id="org-desc">A founder leads three department heads: Maya in Operations, Dan in Communications and Ana in Marketing. Each head manages one person and two agents. Operations has Tomás in support and the Intake and Ledger agents. Communications has Priya, an editor, and the Inbox and Briefing agents. Marketing has Lee, a designer, and the Scout and Echo agents. Agents hand work to each other across teams.</desc><path class="org-line " style="--i:0" d="M500 132 V148 H190 V164"/><path class="org-line " style="--i:1" d="M500 132 V148 H500 V164"/><path class="org-line " style="--i:2" d="M500 132 V148 H810 V164"/><path class="org-line " style="--i:3" d="M190 268 V284 H80 V300"/><path class="org-line org-line--agent" style="--i:4" d="M190 268 V284 H190 V300"/><path class="org-line org-line--agent" style="--i:5" d="M190 268 V284 H300 V300"/><path class="org-line org-line--agent" style="--i:6" d="M500 268 V284 H390 V300"/><path class="org-line " style="--i:7" d="M500 268 V284 H500 V300"/><path class="org-line org-line--agent" style="--i:8" d="M500 268 V284 H610 V300"/><path class="org-line org-line--agent" style="--i:9" d="M810 268 V284 H700 V300"/><path class="org-line " style="--i:10" d="M810 268 V284 H810 V300"/><path class="org-line org-line--agent" style="--i:11" d="M810 268 V284 H920 V300"/><path id="ho0" class="handoff" d="M190 410 C190 438 390 438 390 410"><title>Intake passes customer email to Inbox</title></path><circle class="handoff-dot" r="5"><animateMotion dur="2.6s" begin="0.0s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear"><mpath href="#ho0"/></animateMotion></circle><path id="ho1" class="handoff" d="M300 410 C300 466 610 466 610 410"><title>Ledger sends open invoice queries to Briefing</title></path><circle class="handoff-dot" r="5"><animateMotion dur="3.0s" begin="0.7s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear"><mpath href="#ho1"/></animateMotion></circle><path id="ho2" class="handoff" d="M700 410 C700 452 920 452 920 410"><title>Scout hands research to Echo</title></path><circle class="handoff-dot" r="5"><animateMotion dur="3.4000000000000004s" begin="1.4s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear"><mpath href="#ho2"/></animateMotion></circle><g class="org-node org-person " style="--i:0"><circle cx="500" cy="58" r="26"/><text class="mk" x="500" y="63">JS</text><text x="500" y="108">Founder</text></g><g class="org-node org-person " style="--i:0"><circle cx="190" cy="190" r="26"/><text class="mk" x="190" y="195">MK</text><text x="190" y="240">Maya</text><text class="sub" x="190" y="257">Operations</text></g><g class="org-node org-person " style="--i:0"><circle cx="500" cy="190" r="26"/><text class="mk" x="500" y="195">DO</text><text x="500" y="240">Dan</text><text class="sub" x="500" y="257">Communications</text></g><g class="org-node org-person " style="--i:0"><circle cx="810" cy="190" r="26"/><text class="mk" x="810" y="195">AL</text><text x="810" y="240">Ana</text><text class="sub" x="810" y="257">Marketing</text></g><g class="org-node org-person " style="--i:0"><circle cx="80" cy="326" r="26"/><text class="mk" x="80" y="331">TR</text><text x="80" y="376">Tomás</text><text class="sub" x="80" y="393">Support</text></g><g class="org-node org-agent" style="--i:0"><rect x="164" y="300" width="52" height="52" rx="14"/><g class="ico" transform="translate(178 314)"><path d="M3 13h5l1.5 3h5L16 13h5M5 5h14l2 8v6H3v-6z"/></g><text x="190" y="376">Intake</text><text class="sub" x="190" y="393">agent</text></g><g class="org-node org-agent" style="--i:1"><rect x="274" y="300" width="52" height="52" rx="14"/><g class="ico" transform="translate(288 314)"><path d="M4 4h16v16H4zM4 9h16M9 9v11M13 13h4M13 16h4"/></g><text x="300" y="376">Ledger</text><text class="sub" x="300" y="393">agent</text></g><g class="org-node org-agent" style="--i:2"><rect x="364" y="300" width="52" height="52" rx="14"/><g class="ico" transform="translate(378 314)"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></g><text x="390" y="376">Inbox</text><text class="sub" x="390" y="393">agent</text></g><g class="org-node org-person " style="--i:0"><circle cx="500" cy="326" r="26"/><text class="mk" x="500" y="331">PK</text><text x="500" y="376">Priya</text><text class="sub" x="500" y="393">Editor</text></g><g class="org-node org-agent" style="--i:3"><rect x="584" y="300" width="52" height="52" rx="14"/><g class="ico" transform="translate(598 314)"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4M9 12h7M9 15h7M9 18h4"/></g><text x="610" y="376">Briefing</text><text class="sub" x="610" y="393">agent</text></g><g class="org-node org-agent" style="--i:4"><rect x="674" y="300" width="52" height="52" rx="14"/><g class="ico" transform="translate(688 314)"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/></g><text x="700" y="376">Scout</text><text class="sub" x="700" y="393">agent</text></g><g class="org-node org-person " style="--i:0"><circle cx="810" cy="326" r="26"/><text class="mk" x="810" y="331">LW</text><text x="810" y="376">Lee</text><text class="sub" x="810" y="393">Designer</text></g><g class="org-node org-agent" style="--i:5"><rect x="894" y="300" width="52" height="52" rx="14"/><g class="ico" transform="translate(908 314)"><circle cx="12" cy="12" r="2"/><path d="M8 8a5.6 5.6 0 0 0 0 8M16 8a5.6 5.6 0 0 1 0 8M5 5a10 10 0 0 0 0 14M19 5a10 10 0 0 1 0 14"/></g><text x="920" y="376">Echo</text><text class="sub" x="920" y="393">agent</text></g></svg>
+        </div>
+        <p class="scroll-hint">Scroll sideways to see the whole chart.</p>
+      </div>
+    </section>
+
+    <!-- Roster -->
+    <section class="section section--white" id="agents">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Hire agents the way you hire people</h2>
+          <p>Every agent we build starts with a job description: what it is responsible for, what it may do on its own, and when it has to ask. Here are some of the roles we build most.</p>
+        </div>
+
+        <div class="depts">
+          <div class="dept">
+            <h3>Operations</h3>
+            <p>The work that keeps the lights on: requests, invoices, checklists and follow-ups.</p>
+            <div class="badges">
+              <article class="badge">
+                <div class="badge-id">
+                  <span class="badge-av" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#141b2d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13h5l1.5 3h5L16 13h5M5 5h14l2 8v6H3v-6z"/></svg></span>
+                  <div><b>Intake</b><span>Triages every request</span></div>
+                </div>
+                <dl>
+                  <div><dt>On its own</dt><dd>Reads requests from email, forms and chat, tags and prioritises them, routes them to the right person and asks the sender for anything missing.</dd></div>
+                  <div class="asks"><dt>Checks with you</dt><dd>Anything urgent, and anything that doesn't fit a category you've agreed.</dd></div>
+                  <div><dt>Works in</dt><dd class="tools"><span>Gmail</span><span>Helpdesk</span><span>Slack</span></dd></div>
+                </dl>
+                <div class="badge-foot"><span>Reports to <b>Ops lead</b></span></div>
+              </article>
+              <article class="badge">
+                <div class="badge-id">
+                  <span class="badge-av" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#141b2d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4zM4 9h16M9 9v11M13 13h4M13 16h4"/></svg></span>
+                  <div><b>Ledger</b><span>Keeps the books matched</span></div>
+                </div>
+                <dl>
+                  <div><dt>On its own</dt><dd>Matches invoices to orders and payments, flags mismatches, drafts supplier queries and keeps the month-end checklist current.</dd></div>
+                  <div class="asks"><dt>Checks with you</dt><dd>Before any message about money goes out.</dd></div>
+                  <div><dt>Works in</dt><dd class="tools"><span>Xero</span><span>Sheets</span><span>Email</span></dd></div>
+                </dl>
+                <div class="badge-foot"><span>Reports to <b>Finance lead</b></span></div>
+              </article>
+            </div>
+          </div>
+
+          <div class="dept">
+            <h3>Communications</h3>
+            <p>Inboxes, updates and the messages nobody has time to write well.</p>
+            <div class="badges">
+              <article class="badge">
+                <div class="badge-id">
+                  <span class="badge-av" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#141b2d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></span>
+                  <div><b>Inbox</b><span>Answers in your voice</span></div>
+                </div>
+                <dl>
+                  <div><dt>On its own</dt><dd>Drafts replies in your tone, summarises long threads and follows up when a conversation goes quiet.</dd></div>
+                  <div class="asks"><dt>Checks with you</dt><dd>Before sending anything new, sensitive, or to someone you haven't written to before.</dd></div>
+                  <div><dt>Works in</dt><dd class="tools"><span>Gmail</span><span>Outlook</span><span>CRM</span></dd></div>
+                </dl>
+                <div class="badge-foot"><span>Reports to <b>Account manager</b></span></div>
+              </article>
+              <article class="badge">
+                <div class="badge-id">
+                  <span class="badge-av" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#141b2d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4M9 12h7M9 15h7M9 18h4"/></svg></span>
+                  <div><b>Briefing</b><span>Keeps everyone in the loop</span></div>
+                </div>
+                <dl>
+                  <div><dt>On its own</dt><dd>Writes the weekly team update from tickets, meeting notes and project boards, and prepares agendas before meetings.</dd></div>
+                  <div class="asks"><dt>Checks with you</dt><dd>Before an update goes to the whole company.</dd></div>
+                  <div><dt>Works in</dt><dd class="tools"><span>Notion</span><span>Slack</span><span>Calendar</span></dd></div>
+                </dl>
+                <div class="badge-foot"><span>Reports to <b>Chief of staff</b></span></div>
+              </article>
+            </div>
+          </div>
+
+          <div class="dept">
+            <h3>Marketing</h3>
+            <p>Research, content and the steady publishing that adds up over a year.</p>
+            <div class="badges">
+              <article class="badge">
+                <div class="badge-id">
+                  <span class="badge-av" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#141b2d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/></svg></span>
+                  <div><b>Scout</b><span>Watches the market</span></div>
+                </div>
+                <dl>
+                  <div><dt>On its own</dt><dd>Tracks competitors, reviews and industry news, and sends a weekly brief with every claim linked to its source.</dd></div>
+                  <div class="asks"><dt>Checks with you</dt><dd>When it finds something that needs a decision.</dd></div>
+                  <div><dt>Works in</dt><dd class="tools"><span>Web</span><span>Reviews</span><span>Sheets</span></dd></div>
+                </dl>
+                <div class="badge-foot"><span>Reports to <b>Marketing lead</b></span></div>
+              </article>
+              <article class="badge">
+                <div class="badge-id">
+                  <span class="badge-av" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#141b2d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2"/><path d="M8 8a5.6 5.6 0 0 0 0 8M16 8a5.6 5.6 0 0 1 0 8M5 5a10 10 0 0 0 0 14M19 5a10 10 0 0 1 0 14"/></svg></span>
+                  <div><b>Echo</b><span>Turns one story into many</span></div>
+                </div>
+                <dl>
+                  <div><dt>On its own</dt><dd>Turns one approved piece into posts, a newsletter and release notes in your brand voice, then schedules them.</dd></div>
+                  <div class="asks"><dt>Checks with you</dt><dd>Every first draft, until you tell it otherwise.</dd></div>
+                  <div><dt>Works in</dt><dd class="tools"><span>CMS</span><span>LinkedIn</span><span>Mailchimp</span></dd></div>
+                </dl>
+                <div class="badge-foot"><span>Reports to <b>Marketing lead</b></span></div>
+              </article>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
+    <!-- Flow diagram -->
+    <section class="section" id="how">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Where an agent sits in the work</h2>
+          <p>One refund request, end to end. Agents do the reading, looking up and drafting. A person makes the call wherever judgement or money is involved, and every step is logged.</p>
+        </div>
+
+        <div class="flow-wrap">
+          <div class="flow-scroll">
+            <svg class="flow" data-flow viewBox="0 0 960 440" role="img" aria-labelledby="flow-title">
+              <title id="flow-title">Diagram of a refund request moving between people, agents and systems, described in the numbered list beside it.</title>
+              <rect class="lane" x="0" y="0" width="960" height="140"/>
+              <rect class="lane" x="0" y="300" width="960" height="140"/>
+              <text class="lane-label" x="20" y="28">People</text>
+              <text class="lane-label" x="20" y="174">Agents</text>
+              <text class="lane-label" x="20" y="328">Systems</text>
+
+              <path class="track" data-track/>
+              <path class="trail" data-trail/>
+
+              <g class="node n-human" data-step="1" data-x="150" data-y="62">
+                <circle cx="150" cy="62" r="26"/>
+                <text x="150" y="67">SA</text>
+                <text class="side" x="188" y="58">Customer</text>
+                <text class="sub side" x="188" y="76">asks for a refund</text>
+              </g>
+              <g class="node n-agent" data-step="2" data-x="310" data-y="220">
+                <rect x="245" y="193" width="130" height="54" rx="14"/>
+                <text x="310" y="217">Intake agent</text>
+                <text class="sub" x="310" y="234">reads and tags it</text>
+              </g>
+              <g class="node n-sys" data-step="3" data-x="430" data-y="370">
+                <rect x="365" y="343" width="130" height="54" rx="10"/>
+                <text x="430" y="367">Orders + CRM</text>
+                <text class="sub" x="430" y="384">order and history</text>
+              </g>
+              <g class="node n-agent" data-step="4" data-x="560" data-y="220">
+                <rect x="495" y="193" width="130" height="54" rx="14"/>
+                <text x="560" y="217">Inbox agent</text>
+                <text class="sub" x="560" y="234">drafts reply + refund</text>
+              </g>
+              <g class="node n-check" data-step="5" data-x="690" data-y="62">
+                <path d="M690 28 L724 62 L690 96 L656 62 Z"/>
+                <text x="690" y="67">MK</text>
+                <text class="side" x="736" y="58">Maya, Ops lead</text>
+                <text class="sub side" x="736" y="76">approves refunds over €200</text>
+              </g>
+              <g class="node n-sys" data-step="6" data-x="760" data-y="370">
+                <rect x="695" y="343" width="130" height="54" rx="10"/>
+                <text x="760" y="367">Helpdesk + Payments</text>
+                <text class="sub" x="760" y="384">reply sent, refund issued</text>
+              </g>
+              <g class="node n-sys" data-step="7" data-x="900" data-y="220">
+                <rect x="850" y="193" width="100" height="54" rx="10"/>
+                <text x="900" y="217">Audit log</text>
+                <text class="sub" x="900" y="234">every step kept</text>
+              </g>
+
+              <circle class="packet-ring" r="11" data-packet-ring cx="-50" cy="-50"/>
+              <circle class="packet" r="6" data-packet cx="-50" cy="-50"/>
+            </svg>
+          </div>
+          <p class="scroll-hint">Scroll sideways to follow the request.</p>
+
+          <div>
+            <ol class="steps" data-steps>
+              <li data-step="1"><span><b>A customer emails</b> asking for a refund on a late order.</span></li>
+              <li data-step="2"><span><b>Intake</b> reads it, tags it as a refund and routes it.</span></li>
+              <li data-step="3"><span><b>It looks up</b> the order, delivery status and the customer's history.</span></li>
+              <li data-step="4"><span><b>Inbox drafts</b> the reply and prepares the refund.</span></li>
+              <li data-step="5" class="is-check"><span><b>Maya approves.</b> The refund is over the limit she set, so the agent waits for her.</span></li>
+              <li data-step="6"><span><b>The agent sends</b> the reply and issues the refund.</span></li>
+              <li data-step="7"><span><b>Everything is logged:</b> what it saw, what it did and who approved.</span></li>
+            </ol>
+            <p class="flow-note">Under the limit, steps 4 to 6 happen without waiting. You decide where the limits are.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Onboarding -->
+    <section class="section section--white" id="process">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Onboarding, not installation</h2>
+          <p>We treat an agent like a new hire: a clear role, a probation period, and more responsibility as it earns it. We start with one process that matters, not a transformation programme.</p>
+        </div>
+        <ol class="onboard" data-reveal>
+          <li>
+            <span class="step-n">1</span>
+            <h3>Shadow</h3>
+            <div class="autonomy" aria-hidden="true"><i style="--a:4%"></i></div>
+            <p>We spend a week with your team and pick the one process most worth handing over.</p>
+          </li>
+          <li>
+            <span class="step-n">2</span>
+            <h3>Job description</h3>
+            <div class="autonomy" aria-hidden="true"><i style="--a:10%"></i></div>
+            <p>Scope, permissions, when to ask and how we'll measure it, signed off by the agent's manager.</p>
+          </li>
+          <li>
+            <span class="step-n">3</span>
+            <h3>Build</h3>
+            <div class="autonomy" aria-hidden="true"><i style="--a:22%"></i></div>
+            <p>We build the agent and its connections, then test it on last month's real cases.</p>
+          </li>
+          <li>
+            <span class="step-n">4</span>
+            <h3>Probation</h3>
+            <div class="autonomy" aria-hidden="true"><i style="--a:45%"></i></div>
+            <p>It works alongside your team. A person reviews every action before it goes out.</p>
+          </li>
+          <li>
+            <span class="step-n">5</span>
+            <h3>Promotion</h3>
+            <div class="autonomy" aria-hidden="true"><i style="--a:82%"></i></div>
+            <p>As it earns trust, review moves from every action to samples and exceptions. Then we look at the next role.</p>
+          </li>
+        </ol>
+        <p class="autonomy-label" style="margin-top:28px"><i class="dot dot--agent" aria-hidden="true"></i>&nbsp; The green bar is how much the agent does without a person checking first.</p>
+      </div>
+    </section>
+
+    <!-- Guardrails -->
     <section class="section">
       <div class="wrap">
         <div class="section-head">
-          <span class="eyebrow">Annual Summits &amp; Dev Camps</span>
-          <h2>We meet in person</h2>
-          <p>So far we have met in Japan, Russia, Poland and Portugal.</p>
+          <h2>Every agent comes with</h2>
         </div>
-        <div class="strip">
-          <img src="/assets/img/gallery/dsc_0241-sm.webp" alt="Devadmin team summit" loading="lazy" width="640" height="426">
+        <div class="rules">
+          <div>
+            <svg viewBox="0 0 44 44" aria-hidden="true"><path d="M14 20v13h8" fill="none" stroke="#141b2d" stroke-width="1.8"/><circle cx="14" cy="12" r="7" fill="#d9cfff" stroke="#ad9cf0" stroke-width="1.5"/><rect x="22" y="26" width="15" height="15" rx="4" fill="#b7ec9a" stroke="#8fc274" stroke-width="1.5"/></svg>
+            <div><h3>A manager</h3><p>Every agent reports to a named person on your team, who signs off its job description and decides when it gets more responsibility.</p></div>
+          </div>
+          <div>
+            <svg viewBox="0 0 44 44" aria-hidden="true"><rect x="4" y="4" width="36" height="36" rx="10" fill="none" stroke="#141b2d" stroke-width="1.8" stroke-dasharray="4 4"/><rect x="15" y="15" width="14" height="14" rx="4" fill="#b7ec9a" stroke="#8fc274" stroke-width="1.5"/></svg>
+            <div><h3>A scope</h3><p>It gets only the accounts and permissions its job needs, and nothing it could break by accident.</p></div>
+          </div>
+          <div>
+            <svg viewBox="0 0 44 44" aria-hidden="true"><g fill="none" stroke="#141b2d" stroke-width="1.8" stroke-linecap="round"><path d="M16 10h22M16 19h22M16 28h22M16 37h14"/></g><g fill="#b7ec9a" stroke="#8fc274" stroke-width="1.5"><rect x="4" y="6" width="7" height="7" rx="2"/><rect x="4" y="15" width="7" height="7" rx="2"/><rect x="4" y="24" width="7" height="7" rx="2"/></g><circle cx="7.5" cy="37" r="3.5" fill="#d9cfff" stroke="#ad9cf0" stroke-width="1.5"/></svg>
+            <div><h3>A paper trail</h3><p>Every action is logged with what the agent saw, what it decided and why, so anyone can review it later.</p></div>
+          </div>
+          <div>
+            <svg viewBox="0 0 44 44" aria-hidden="true"><rect x="4" y="13" width="36" height="18" rx="9" fill="none" stroke="#141b2d" stroke-width="1.8"/><circle cx="13" cy="22" r="6" fill="#d9cfff" stroke="#ad9cf0" stroke-width="1.5"/></svg>
+            <div><h3>An off switch</h3><p>One click pauses an agent and hands its queue back to a person. You own the agents, the prompts and the data.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section section--white">
+      <div class="wrap about">
+        <div>
+          <h2>Engineers first</h2>
+          <p>Devadmin started as a globally distributed engineering team building high-performance systems that serve millions of pages every day. That's why our agents are built like production software: tested, monitored and maintained after launch.</p>
+          <p>We practise agentic software development and build with agents every day, so we know where they help and where they still need a person.</p>
+          <p>We're a learning organisation, spread across countries, and we meet in person every year. So far we have met in Japan, Russia, Poland and Portugal.</p>
+          <div class="btn-row">
+            <a class="btn btn--ghost" href="/values/">Our values</a>
+            <a class="btn btn--ghost" href="/work-with-us/">Work with us</a>
+          </div>
+        </div>
+        <div class="mosaic">
+          <img src="/assets/img/gallery/dsc_0241-sm.webp" alt="The Devadmin team at an annual summit" loading="lazy" width="640" height="426">
           <img src="/assets/img/gallery/p9050052-sm.webp" alt="Devadmin team summit" loading="lazy" width="640" height="480">
           <img src="/assets/img/gallery/img_5007-sm.webp" alt="Devadmin team summit" loading="lazy" width="640" height="480">
           <img src="/assets/img/gallery/dsc_0999-sm.webp" alt="Devadmin team summit" loading="lazy" width="640" height="426">
           <img src="/assets/img/gallery/img_6612-sm.webp" alt="Devadmin team summit" loading="lazy" width="640" height="480">
           <img src="/assets/img/gallery/dsc_1052-sm.webp" alt="Devadmin team summit" loading="lazy" width="640" height="426">
         </div>
-        <div class="btn-row">
-          <a class="btn btn--ghost" href="/work-with-us/#summits">See all photos →</a>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="wrap">
+        <div class="contact">
+          <div>
+            <h2>Which process would you hand over first?</h2>
+            <p>Tell us about it in a few lines. We'll reply with how an agent would do the job, what it would need access to, and what it would check with you.</p>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="mailto:hello@devadmin.com?subject=An%20agent%20for%20our%20team">Email hello@devadmin.com</a>
+          </div>
         </div>
       </div>
     </section>
@@ -114,15 +434,16 @@
     <div class="wrap">
       <div class="foot-brand"><img src="/assets/img/logo.png" alt="" width="36" height="24">Devadmin</div>
       <nav aria-label="Footer">
-        <a href="/work-with-us/">Work With Us</a>
+        <a href="/#agents">Agents</a>
+        <a href="/#how">How it works</a>
         <a href="/values/">Our Values</a>
-        <a href="/jobs/">Jobs</a>
+        <a href="/work-with-us/">Work With Us</a>
         <a href="https://www.youtube.com/channel/UCO7cIjyMW2nSsRySxSyuRMg/playlists" rel="noopener">Our YouTube</a>
       </nav>
       <div>© Devadmin</div>
     </div>
   </footer>
 
-  <script src="/assets/js/site.js?v=1" defer></script>
+  <script src="/assets/js/site.js?v=4" defer></script>
 </body>
 </html>

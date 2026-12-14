@@ -7,13 +7,12 @@ Plain static HTML, one stylesheet, and a little vanilla JS, with **no build step
 ## Structure
 
 ```
-index.html               Home
+index.html               Home (agent agency: hero channel, agent roster, flow diagram, onboarding)
 work-with-us/index.html  Work With Us (benefits, testimonials, summit photo gallery)
 values/index.html        Our Values
-jobs/index.html          Jobs
 404.html                 Not-found page (GitHub Pages serves it automatically)
 assets/css/site.css      All styles (colour tokens at the top)
-assets/js/site.js        Mobile menu + gallery lightbox
+assets/js/site.js        Mobile menu, home-page animations, gallery lightbox
 assets/img/              Logo, favicons, gallery/ (NAME.webp full size, NAME-sm.webp thumbnail)
 robots.txt               Blocks all crawlers (site is not meant to be crawled)
 sitemap.xml              List of page URLs
@@ -21,7 +20,7 @@ CNAME                    Custom domain for GitHub Pages
 .nojekyll                Tells Pages to serve files as-is (no Jekyll)
 ```
 
-The page URLs (`/work-with-us/`, `/values/`, `/jobs/`) match the old WordPress site, so existing links keep working.
+The page URLs (`/work-with-us/`, `/values/`) match the old WordPress site, so existing links keep working. The old `/jobs/` page was removed; it now falls through to `404.html`.
 
 ## Preview locally
 
@@ -33,9 +32,9 @@ Asset paths are root-absolute (`/assets/...`), so open the site through the serv
 
 ## Editing
 
-- The header and footer are repeated in each page. If you change the nav, update all five HTML files (`index.html`, the three page folders, `404.html`). On each page, the current page's link gets `aria-current="page"`.
+- The header and footer are repeated in each page. If you change the nav, update all four HTML files (`index.html`, `work-with-us/`, `values/`, `404.html`). On each page, the current page's link gets `aria-current="page"`.
 - After editing `site.css` or `site.js`, bump the `?v=N` on their `<link>`/`<script>` tags in every page so browsers fetch the new version.
-- To add a job, copy the `<article class="job">` block in `jobs/index.html`.
+- To add an agent to the roster, copy an `<article class="badge">` block in `index.html`.
 - To add gallery photos, make two WebPs (full ≤1600px, thumbnail ≤640px) in `assets/img/gallery/` and add a `<button data-full=...>` line in `work-with-us/index.html`:
 
   ```
