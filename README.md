@@ -22,6 +22,10 @@ CNAME                    Custom domain for GitHub Pages
 
 The page URLs (`/work-with-us/`, `/values/`) match the old WordPress site, so existing links keep working. The old `/jobs/` page was removed; it now falls through to `404.html`.
 
+## Link checking
+
+`python3 scripts/check-links.py` checks every internal link and `#anchor` (add `--external` to fetch outside links too). GitHub Actions runs it on every push and pull request (`.github/workflows/links.yml`), and a broken internal link fails the check.
+
 ## Preview locally
 
 ```
